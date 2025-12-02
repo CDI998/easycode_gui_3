@@ -650,6 +650,11 @@ class Blocks extends React.Component {
             const generatorName = getGeneratorNameFromDeviceType(this.props.deviceType);
             code = this.ScratchBlocks[generatorName].workspaceToCode(this.workspace);
         } catch (e) {
+            const blocks = this.workspace.getAllBlocks(false); 
+            console.log(blocks);
+
+            console.error("workspaceToCode 发生异常：", e);
+            console.error("异常堆栈：", e.stack);
             code = e.message;
         }
         return code;

@@ -29,6 +29,7 @@
     font-weight: bold;
     background-color: $motion-primary;
     color: $ui-white;
+    background:yellow;
 }
 
 .main-menu {

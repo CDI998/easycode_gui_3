@@ -777,6 +777,42 @@ const deviceData = [
         featured: true,
         disabled: false,
         hide: true
+    },
+    {
+        name: 'Raspberry Pi Pico cdi',
+        deviceId: 'micropythonRaspberryPiPico',
+        manufactor: 'Raspberry Pi Foundation cdi',
+        learnMore: 'https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html#pico-1-technical-specification',
+        type: DeviceType.microPython,
+        iconURL: raspberryPiPicoIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="A friendly, easy-to-use microcontroller board that brings your electronics ideas to life." // eslint-disable-line max-len
+                description="Description for the Raspberry Pi Pico device"
+                id="gui.device.raspberryPiPicoIconURL.description"
+            />
+        ),
+        featured: true,
+        disabled: false,
+        bluetoothRequired: false,
+        serialportRequired: true,
+        defaultBaudRate: '9600',
+        internetConnectionRequired: false,
+        launchPeripheralConnectionFlow: true,
+        useAutoScan: false,
+        connectionIconURL: raspberryPiPicoConnectionIconURL,
+        connectionSmallIconURL: raspberryPiPicoConnectionSmallIconURL,
+        connectingMessage: (
+            <FormattedMessage
+                defaultMessage="Connecting"
+                description="Message to help people connect to their device."
+                id="gui.device.connectingMessage"
+            />
+        ),
+        programMode: ['upload'],
+        programLanguage: ['block', 'microPython'],
+        tags: ['microPython'],
+        helpLink: 'https://wiki.openblock.cc/general-hardware-guidelines/boards/raspberry-pi-pico'
     }
 ];
 
