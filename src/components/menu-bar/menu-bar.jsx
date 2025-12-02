@@ -292,6 +292,7 @@ class MenuBar extends React.Component {
         this.props.onRequestCloseFile();
     }
     handleClickSave () {
+        console.log('cditest: handleClickSave');
         this.props.onClickSave();
         this.props.onRequestCloseFile();
     }
@@ -300,6 +301,7 @@ class MenuBar extends React.Component {
         this.props.onRequestCloseFile();
     }
     handleClickSeeCommunity (waitForUpdate) {
+        console.log('cditest: handleClickSeeCommunity');
         if (this.props.shouldSaveBeforeTransition()) {
             this.props.autoUpdateProject(); // save before transitioning to project page
             waitForUpdate(true); // queue the transition to project page
@@ -349,9 +351,11 @@ class MenuBar extends React.Component {
         }
     }
     handleClickOpenCommunity () {
+        console.log('cditest: handleClickOpenCommunity');
         window.open('https://community.openblock.cc');
     }
     handleClickOpenWiki () {
+        console.log('cditest: handleClickOpenWiki');
         window.open('https://wiki.openblock.cc');
     }
     restoreOptionMessage (deletedItem) {

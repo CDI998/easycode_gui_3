@@ -25,9 +25,11 @@ document.body.appendChild(appTarget);
 if (supportedBrowser()) {
     // require needed here to avoid importing unsupported browser-crashing code
     // at the top level
+    console.log('cditest-测试');
     require('./render-gui.jsx').default(appTarget);
 
 } else {
+    console.log("进入了 ELSE，不支持的浏览器");
     BrowserModalComponent.setAppElement(appTarget);
     const WrappedBrowserModalComponent = AppStateHOC(BrowserModalComponent, true /* localesOnly */);
     const handleBack = () => {};
